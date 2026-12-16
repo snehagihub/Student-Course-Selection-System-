@@ -551,7 +551,7 @@ int main()
     addCourse(201, "DSA", 4, 35);
     addCourse(202, "CPP", 3, 30);
 }
-loadCourses();
+
 loadStudents(); 
 loadEnrollments();
  
